@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "passcode": "1112",
+  "showEdit": true,
+  "recipient": "My Love",
+  "photos": {
+    "camera": "",
+    "tv": "",
+    "polaroids": [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "texts": {
+    "lockTitle": "Enter a passcode",
+    "lockSub": "A tiny surprise is waiting just for you",
+    "lockHint": "Hint: our favourite date",
+    "wrongTitle": "Wrong passcode",
+    "wrongSub": "Aww, that is not it. Try once more, cutie pie.",
+    "hubTitle": "Click on gifts to open",
+    "hubSub": "Three little surprises, wrapped with love",
+    "giftLabels": [
+      "Camera & cake",
+      "Cherished moments",
+      "A love letter"
+    ],
+    "gift1Kicker": "a little snapshot of us",
+    "gift1Title": "Happy Birthday",
+    "gift1Left": "Every year with you feels like the softest little miracle. Thank you for filling ordinary days with confetti, warm hugs and far too many snacks.",
+    "gift1Right": "I hope this birthday feels as special as you make my whole world feel. Keep smiling, keep shining, and please save me the first slice of cake.",
+    "cakeTitle": "Make a wish",
+    "cakeSub": "Blow your candle",
+    "cakeBlownSub": "Click on the cake",
+    "wishLeft": "May your day be all soft edges, sweet surprises and belly laughs. You deserve every single good thing.",
+    "wishRight": "Close your eyes and make it count. I will be right here, wishing for the very same things too.",
+    "wishMade": "Wish made!",
+    "sliceText": "A slice for the birthday star",
+    "micPrompt": "or blow into your mic",
+    "garlandTitle": "Moments I Cherish With You",
+    "garlandSub": "A tiny garland of my favourite memories",
+    "captions": [
+      "The day we laughed until we cried",
+      "Our little coffee adventure",
+      "That golden-hour walk",
+      "Just us, being us"
+    ],
+    "letterTitle": "To the love of my life...",
+    "letterBody": [
+      "Somehow you turned an ordinary life into my favourite story. Every morning is a little brighter, every joke a little dumber, and every day a little softer because you are in it.",
+      "Thank you for being my calm and my chaos, my biggest cheerleader and my favourite hello. Loving you is the easiest thing I have ever done.",
+      "So here is to another year of us: more sleepy Sundays, more silly selfies, more cake, and a whole lot of annoying each other in the most loving way possible."
+    ],
+    "letterSignoff": "Forever yours, always.",
+    "tvCaption": "our little rerun",
+    "finalTop": "I want to annoy you",
+    "finalMain": "for the rest of my life",
+    "finalSub": "Happy birthday, my favourite human.",
+    "finalSmall": "made with love, for you"
+  }
+}
